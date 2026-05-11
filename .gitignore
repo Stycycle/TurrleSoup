@@ -1,0 +1,65 @@
+# 项目特定文件
+AGENTS.md
+CLAUDE.md
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# === 前端 (Next.js / Node.js) ===
+# 依赖
+frontend/node_modules/
+frontend/.pnp
+frontend/.pnp.js
+
+# 构建输出
+frontend/.next/
+frontend/out/
+frontend/dist/
+
+# Vercel
+frontend/.vercel
+
+# TypeScript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# 本地环境变量（保留 .env.example）
+frontend/.env*.local
+
+# === 后端 (Python) ===
+# 字节码
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# 虚拟环境
+backend/venv/
+backend/.venv/
+backend/env/
+
+# 测试 / 覆盖率
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.tox/
+
+# === 模型 ===
+# LoRA 权重等大文件（路径引用，实际权重不在仓库中）
+model/saves/
+
+# 日志
+*.log
+
+# 通用
+*.tmp
+*.temp
